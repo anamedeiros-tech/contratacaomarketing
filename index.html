@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Marketing Automotivo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .bg-pattern {
+            background-color: #ffffff;
+            background-image:  radial-gradient(#f3f4f6 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-pattern text-gray-900">
+
+    <!-- Header -->
+    <header class="bg-black text-white p-6 sticky top-0 z-50 shadow-xl border-b border-orange-500/30">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-5">
+                <!-- Logo G30 -->
+                <img src="https://raw.githubusercontent.com/raissa-ux/G30/a78aa62aaa4280ff10320922ea7e307ba0667ffb/Horiz.%20Positivo.png" 
+                     alt="Logo G30" 
+                     class="h-12 md:h-16 w-auto object-contain"
+                     onerror="this.onerror=null; this.src='https://via.placeholder.com/150x50?text=LOGO+LOJA';">
+                
+                <div class="h-10 w-px bg-gray-700 hidden md:block"></div>
+                
+                <div>
+                    <h1 class="text-xl md:text-2xl font-black italic tracking-tighter leading-none">
+                        DASHBOARD <span class="text-orange-500">MARKETING AUTOMOTIVO</span>
+                    </h1>
+                    <p class="text-gray-400 text-[10px] md:text-xs mt-1 uppercase tracking-widest font-bold">Guia Supremo de Gestão de Conteúdo</p>
+                </div>
+            </div>
+            <div class="bg-orange-500 text-black px-4 py-2 font-bold rounded-md flex items-center gap-2 text-sm shadow-lg">
+                <i data-lucide="car"></i> GESTÃO PRO - 2026
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- SEÇÃO 1: PERFIL & VAGA -->
+        <section id="perfil">
+            <div class="flex items-center gap-3 mb-6 border-l-8 border-orange-500 pl-4">
+                <i data-lucide="briefcase" class="text-orange-600"></i>
+                <h2 class="text-2xl font-black uppercase tracking-tight italic">01. Perfil do Profissional & Vaga</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card Perfil -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 flex items-center gap-3 border-b border-gray-50 text-orange-600">
+                        <i data-lucide="users"></i>
+                        <h3 class="font-bold uppercase tracking-wider text-sm">O Perfil Ideal</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="flex gap-3">
+                                <i data-lucide="check-circle" class="text-orange-500 shrink-0"></i>
+                                <div>
+                                    <span class="font-bold">Perfil Híbrido:</span>
+                                    <p class="text-sm text-gray-600">Criativo (estética), Estratégico (dados) e Comunicativo (gravação).</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-3">
+                                <i data-lucide="check-circle" class="text-orange-500 shrink-0"></i>
+                                <div>
+                                    <span class="font-bold">Olhar Fotográfico:</span>
+                                    <p class="text-sm text-gray-600">Saber valorizar rodas, painel, ronco e detalhes de conservação.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-3">
+                                <i data-lucide="check-circle" class="text-orange-500 shrink-0"></i>
+                                <div>
+                                    <span class="font-bold">Domínio de Ferramentas:</span>
+                                    <p class="text-sm text-gray-600">CapCut, Canva, Meta Business Suite e Google Meu Negócio.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card Anúncio -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 flex items-center gap-3 border-b border-gray-50 text-black">
+                        <i data-lucide="layout"></i>
+                        <h3 class="font-bold uppercase tracking-wider text-sm">Resumo do Anúncio</h3>
+                    </div>
+                    <div class="p-6">
+                        <div id="anuncioTexto" class="bg-gray-100 p-4 rounded text-xs font-mono whitespace-pre-wrap h-40 overflow-y-auto border border-gray-200">🚀 VAGA: SOCIAL MEDIA & CONTENT CREATOR
+
+Estamos em busca de alguém para transformar nosso pátio em uma vitrine irresistível!
+
+📝 O que você vai fazer:
+• Captar fotos e vídeos de alta qualidade.
+• Criar Reels dinâmicos e Stories diários.
+• Gerenciar leads via Direct e WhatsApp.
+• Humanizar nossa equipe e processos.
+
+🚀 Diferencial: Experiência no setor ou paixão por carros.</div>
+                        <button onclick="copyToClipboard('anuncioTexto')" class="mt-4 w-full bg-black text-white py-2 rounded font-bold text-xs uppercase hover:bg-orange-600 transition-colors">Copiar Texto para Vaga</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: SELEÇÃO & TESTE PRÁTICO -->
+        <section id="selecao">
+            <div class="flex items-center gap-3 mb-6 border-l-8 border-orange-500 pl-4">
+                <i data-lucide="users" class="text-orange-600"></i>
+                <h2 class="text-2xl font-black uppercase tracking-tight italic">02. Seleção & Teste Prático</h2>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden mb-6">
+                <div class="p-4 flex items-center gap-3 border-b border-gray-50 text-orange-600 font-bold uppercase text-sm">
+                    <i data-lucide="award"></i> Roteiro de Teste Prático (Duração: 1h)
+                </div>
+                <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-4 bg-orange-50 rounded-lg border-t-4 border-orange-500">
+                        <h4 class="font-bold text-sm mb-2 uppercase italic">1. Vídeo (Reels)</h4>
+                        <p class="text-xs text-gray-600">Gravar e editar um vídeo de 30s de um SUV/Sedan. Avaliar ângulos, foco, som e ritmo.</p>
+                    </div>
+                    <div class="p-4 bg-orange-50 rounded-lg border-t-4 border-orange-500">
+                        <h4 class="font-bold text-sm mb-2 uppercase italic">2. Legenda (Copy)</h4>
+                        <p class="text-xs text-gray-600">Escrever o post. Avaliar gramática, clareza técnica e gatilhos de venda (Simule Parcelas, etc).</p>
+                    </div>
+                    <div class="p-4 bg-orange-50 rounded-lg border-t-4 border-orange-500">
+                        <h4 class="font-bold text-sm mb-2 uppercase italic">3. Stories</h4>
+                        <p class="text-xs text-gray-600">Simular sequência de 3 stories vendendo o carro. Avaliar desenvoltura e interação.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Perguntas -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 border-b border-gray-50 text-orange-600 flex items-center gap-2">
+                        <i data-lucide="message-square"></i> <h3 class="font-bold uppercase text-sm tracking-wider">Perguntas Xeque-Mate</h3>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="p-3 border-l-2 border-orange-200">
+                            <p class="text-sm font-bold">"Se te desse R$ 500 para investir em um único post, qual carro escolheria?"</p>
+                            <p class="text-[10px] text-orange-600 mt-1 uppercase font-black italic">Mapeia visão de negócio e estoque</p>
+                        </div>
+                        <div class="p-3 border-l-2 border-orange-200">
+                            <p class="text-sm font-bold">"Como você reage se eu detestar uma edição que você levou horas fazendo?"</p>
+                            <p class="text-[10px] text-orange-600 mt-1 uppercase font-black italic">Mapeia maturidade profissional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Red Flags -->
+                <div class="bg-white border-2 border-black rounded-xl p-6 shadow-sm">
+                    <h3 class="text-black font-black uppercase text-sm mb-4 flex items-center gap-2">
+                        <i data-lucide="alert-triangle" class="text-orange-500"></i> 🚩 SINAIS DE ALERTA (Filtro)
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="p-3 bg-red-50 rounded-lg text-[11px] border-l-4 border-red-500">
+                            <span class="font-bold block mb-1">Sem Humanização:</span> "Não gosto de aparecer e não gosto de dirigir pessoas."
+                        </div>
+                        <div class="p-3 bg-red-50 rounded-lg text-[11px] border-l-4 border-red-500">
+                            <span class="font-bold block mb-1">Lentidão:</span> "Levo 2 dias para entregar um vídeo de 30 segundos."
+                        </div>
+                        <div class="p-3 bg-red-50 rounded-lg text-[11px] border-l-4 border-red-500">
+                            <span class="font-bold block mb-1">Excesso de Filtro:</span> "Uso filtros pesados em tudo." (Gera desconfiança).
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 bg-black text-white p-6 rounded-xl border-b-4 border-orange-500 flex items-center gap-6 shadow-xl">
+                <i data-lucide="zap" class="text-orange-500 shrink-0 w-12 h-12"></i>
+                <div>
+                    <h4 class="font-black uppercase italic text-orange-500 text-lg">Sinal de Contratação Imediata:</h4>
+                    <p class="text-sm leading-relaxed">Se o candidato <span class="underline font-bold text-orange-400 text-base">limpar a lente do celular</span> antes de gravar e pedir as <span class="underline font-bold text-orange-400 text-base">chaves</span> para mostrar o interior e motor sem você mandar, ele tem o "feeling".</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: ROTINAS & CANAIS -->
+        <section id="rotinas">
+            <div class="flex items-center gap-3 mb-6 border-l-8 border-orange-500 pl-4">
+                <i data-lucide="clock" class="text-orange-600"></i>
+                <h2 class="text-2xl font-black uppercase tracking-tight italic">03. Rotinas & Ecossistema de Canais</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Rotina Diária -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 bg-gray-50 border-b font-bold text-xs uppercase text-orange-600 flex items-center gap-2">
+                        <i data-lucide="clock" size="16"></i> Diário (Operacional)
+                    </div>
+                    <div class="p-6">
+                        <ul class="text-xs space-y-3">
+                            <li class="flex gap-2">🔹 <strong>Monitorar Estoque:</strong> Registra carro que chega limpo.</li>
+                            <li class="flex gap-2">🔹 <strong>Stories Infinitos:</strong> Bastidores e "pílulas" diárias.</li>
+                            <li class="flex gap-2">🔹 <strong>SAC Social:</strong> Responder leads em até 15 min.</li>
+                            <li class="flex gap-2">🔹 <strong>Interação:</strong> Equipe, pátio vivo e café.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Técnica -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 bg-gray-50 border-b font-bold text-xs uppercase text-orange-600 flex items-center gap-2">
+                        <i data-lucide="camera" size="16"></i> Produção Técnica
+                    </div>
+                    <div class="p-6">
+                        <ul class="text-xs space-y-3">
+                            <li class="flex gap-2">📸 <strong>Fotos Padrão:</strong> Todos os ângulos técnicos.</li>
+                            <li class="flex gap-2">🎬 <strong>Reviews Curtos:</strong> Destaques de SUVs/Sedans.</li>
+                            <li class="flex gap-2">✍️ <strong>Copywriting:</strong> Legendas persuasivas.</li>
+                            <li class="flex gap-2">📢 <strong>Direção:</strong> Fazer os vendedores aparecerem.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Estratégica -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 bg-gray-50 border-b font-bold text-xs uppercase text-orange-600 flex items-center gap-2">
+                        <i data-lucide="trending-up" size="16"></i> Estratégia
+                    </div>
+                    <div class="p-6">
+                        <ul class="text-xs space-y-3">
+                            <li class="flex gap-2">📅 <strong>Calendário:</strong> Pautas educativas e comerciais.</li>
+                            <li class="flex gap-2">📊 <strong>Análise:</strong> Ver o que o público mais deseja.</li>
+                            <li class="flex gap-2">💰 <strong>Tráfego Pago:</strong> Impulsionar o post da semana.</li>
+                            <li class="flex gap-2">🔍 <strong>Google:</strong> Manter fotos e localização atualizadas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Multicanais -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden mt-6">
+                <div class="p-4 bg-black text-white font-bold text-xs uppercase flex items-center gap-2">
+                    <i data-lucide="map" size="16"></i> Ecossistema Multicanal
+                </div>
+                <div class="p-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div class="p-4 border rounded-xl bg-gray-50">
+                        <i data-lucide="smartphone" class="mx-auto mb-2 text-orange-500"></i>
+                        <h5 class="font-bold text-xs uppercase">Instagram</h5>
+                        <p class="text-[10px] text-gray-500">Vitrine e Humanização</p>
+                    </div>
+                    <div class="p-4 border rounded-xl bg-gray-50">
+                        <i data-lucide="message-square" class="mx-auto mb-2 text-green-600"></i>
+                        <h5 class="font-bold text-xs uppercase">WhatsApp</h5>
+                        <p class="text-[10px] text-gray-500">Catálogo e Fechamento</p>
+                    </div>
+                    <div class="p-4 border rounded-xl bg-gray-50">
+                        <i data-lucide="map" class="mx-auto mb-2 text-blue-600"></i>
+                        <h5 class="font-bold text-xs uppercase">Google Maps</h5>
+                        <p class="text-[10px] text-gray-500">Busca e Localização</p>
+                    </div>
+                    <div class="p-4 border rounded-xl bg-gray-50">
+                        <i data-lucide="video" class="mx-auto mb-2 text-red-600"></i>
+                        <h5 class="font-bold text-xs uppercase">TikTok/Reels</h5>
+                        <p class="text-[10px] text-gray-500">Atração de novos Clientes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: ESTRATÉGIA & CRONOGRAMA -->
+        <section id="estrategia">
+            <div class="flex items-center gap-3 mb-6 border-l-8 border-orange-500 pl-4">
+                <i data-lucide="calendar" class="text-orange-600"></i>
+                <h2 class="text-2xl font-black uppercase tracking-tight italic">04. Cronograma de Conteúdo</h2>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md border border-gray-200 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm border-collapse">
+                        <thead>
+                            <tr class="bg-black text-white">
+                                <th class="p-4 font-black uppercase text-xs">Dia</th>
+                                <th class="p-4 font-black uppercase text-xs">Feed (O que postar)</th>
+                                <th class="p-4 font-black uppercase text-xs">Stories (A "Vida" da Loja)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-orange-50 transition-colors">
+                                <td class="p-4 font-bold text-orange-600">Segunda</td>
+                                <td class="p-4 text-xs">Oportunidade da Semana (Preço agressivo)</td>
+                                <td class="p-4 text-xs text-gray-600">Bastidores: Preparação dos novos carros</td>
+                            </tr>
+                            <tr class="hover:bg-orange-50 transition-colors bg-gray-50">
+                                <td class="p-4 font-bold text-orange-600">Terça</td>
+                                <td class="p-4 text-xs">Dica Técnica (Dúvida comum de mecânica/taxas)</td>
+                                <td class="p-4 text-xs text-gray-600">Enquetes: Comparativos entre dois modelos</td>
+                            </tr>
+                            <tr class="hover:bg-orange-50 transition-colors">
+                                <td class="p-4 font-bold text-orange-600">Quarta</td>
+                                <td class="p-4 text-xs">Tour no Estoque Geral (Variedade e volume)</td>
+                                <td class="p-4 text-xs text-gray-600">Detalhes de Luxo / Ronco do motor de um esportivo</td>
+                            </tr>
+                            <tr class="hover:bg-orange-50 transition-colors bg-gray-50">
+                                <td class="p-4 font-bold text-orange-600">Quinta</td>
+                                <td class="p-4 text-xs">TBT ou Prova Social (Entrega marcante)</td>
+                                <td class="p-4 text-xs text-gray-600">Caixa de Perguntas: Financiamento/Troca</td>
+                            </tr>
+                            <tr class="hover:bg-orange-50 transition-colors">
+                                <td class="p-4 font-bold text-orange-600">Sexta</td>
+                                <td class="p-4 text-xs">Lifestyle / Carro Premium (Gerar desejo)</td>
+                                <td class="p-4 text-xs text-gray-600">Plantão de Sábado: Convite para o café na loja</td>
+                            </tr>
+                            <tr class="bg-orange-50 font-bold border-t-2 border-orange-200">
+                                <td class="p-4 text-orange-700 uppercase">Sábado</td>
+                                <td class="p-4 text-xs">Live Rápida (Apresentação de Ofertas)</td>
+                                <td class="p-4 text-xs text-gray-600">Movimento da loja em tempo real</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: GESTÃO & CUSTOS -->
+        <section id="gestao">
+            <div class="flex items-center gap-3 mb-6 border-l-8 border-orange-500 pl-4">
+                <i data-lucide="target" class="text-orange-600"></i>
+                <h2 class="text-2xl font-black uppercase tracking-tight italic">05. Gestão de Performance & Custos</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <!-- KPIs -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 border-b border-gray-50 text-black font-bold uppercase text-xs flex items-center gap-2">
+                        <i data-lucide="target" size="16"></i> Indicadores de Sucesso
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded text-sm">
+                            <span class="font-bold">Leads no Direct/WhatsApp</span>
+                            <span class="text-[10px] bg-orange-500 text-white px-2 py-1 rounded font-black">PESO ALTO</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded text-sm">
+                            <span class="font-bold">Qualidade Visual (Marca)</span>
+                            <span class="text-[10px] bg-black text-white px-2 py-1 rounded font-black">PESO MÉDIO</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded text-sm">
+                            <span class="font-bold">Consistência de Postagens</span>
+                            <span class="text-[10px] bg-black text-white px-2 py-1 rounded font-black">PESO MÉDIO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dica de Gestão -->
+                <div class="bg-orange-500 text-white p-6 rounded-xl flex flex-col justify-center text-sm">
+                    <h4 class="font-black italic uppercase text-lg mb-2">Lembre-se Lojista:</h4>
+                    <p class="font-bold mb-4">"O Marketing gera o contato (Lead). O Vendedor fecha o negócio."</p>
+                    <p class="text-xs text-black font-medium leading-relaxed italic border-t border-black/20 pt-4">
+                        Se o Instagram está atraindo pessoas mas a venda não acontece, verifique o tempo de resposta e a abordagem dos seus vendedores no WhatsApp.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Comparativo -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                <div class="p-4 bg-black text-white flex items-center gap-3">
+                    <i data-lucide="dollar-sign"></i>
+                    <h3 class="font-bold uppercase tracking-wider text-sm">Comparativo: Interno vs Agência</h3>
+                </div>
+                <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-5 border-l-4 border-orange-500 bg-orange-50 rounded-r-lg">
+                        <h4 class="font-bold text-sm uppercase mb-3 text-orange-600">Creator In-House (Fixado)</h4>
+                        <ul class="text-[11px] space-y-3">
+                            <li class="flex items-center gap-2">✅ Captura a "alma" e o timing da loja em tempo real.</li>
+                            <li class="flex items-center gap-2">✅ Resposta instantânea a carros novos que chegam.</li>
+                            <li class="flex items-center gap-2">✅ Humanização muito mais autêntica e próxima.</li>
+                            <li class="flex items-center gap-2 text-gray-500 italic">Recomendação: Melhor para volume e confiança.</li>
+                        </ul>
+                    </div>
+                    <div class="p-5 border-l-4 border-gray-400 bg-gray-50 rounded-r-lg">
+                        <h4 class="font-bold text-sm uppercase mb-3 text-gray-600">Agência de Marketing</h4>
+                        <ul class="text-[11px] space-y-3">
+                            <li class="flex items-center gap-2">✅ Equipe especializada e ferramentas de design.</li>
+                            <li class="flex items-center gap-2">✅ Processos padronizados de planejamento.</li>
+                            <li class="flex items-center gap-2 text-gray-500 italic">❌ Distante do dia a dia (Conteúdo pode parecer frio).</li>
+                            <li class="flex items-center gap-2 text-gray-500 italic">❌ Demora na aprovação e postagem de carros.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-6xl mx-auto px-4 mt-12 text-center text-gray-400 text-[10px] uppercase tracking-widest pb-20 border-t pt-8">
+        Guia de Alta Performance Automotiva • Gestão & Estratégia • 2026
+    </footer>
+
+    <script>
+        // Inicializar ícones
+        lucide.createIcons();
+
+        // Função para copiar texto
+        function copyToClipboard(elementId) {
+            const text = document.getElementById(elementId).innerText;
+            const tempInput = document.createElement("textarea");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            
+            // Feedback visual no botão
+            const btn = event.target;
+            const originalText = btn.innerText;
+            btn.innerText = "COPIADO!";
+            btn.classList.replace('bg-black', 'bg-green-600');
+            
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.replace('bg-green-600', 'bg-black');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
